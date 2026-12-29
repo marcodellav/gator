@@ -1,4 +1,4 @@
-module github.com/marcodellav/blogaggregator
+module github.com/marcodellav/gator
 
 go 1.27.1
 
