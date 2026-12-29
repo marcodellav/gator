@@ -5,7 +5,7 @@ import (
 	"fmt"
 	"strconv"
 
-	"github.com/marcodellav/blogaggregator/internal/database"
+	"github.com/marcodellav/gator/internal/database"
 )
 
 func handleBrowse(s *state, cmd command, user database.User) error {

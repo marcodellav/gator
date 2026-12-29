@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/marcodellav/blogaggregator/internal/database"
+	"github.com/marcodellav/gator/internal/database"
 )
 
 // Enhance the addfeed command. It should now automatically create a feed follow record for the current user when they add a feed.

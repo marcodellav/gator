@@ -6,7 +6,7 @@ import (
 	"time"
 
 	"github.com/google/uuid"
-	"github.com/marcodellav/blogaggregator/internal/database"
+	"github.com/marcodellav/gator/internal/database"
 )
 
 func handlerFollow(s *state, cmd command, user database.User) error {

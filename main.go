@@ -6,8 +6,8 @@ import (
 	"os"
 
 	_ "github.com/lib/pq"
-	"github.com/marcodellav/blogaggregator/internal/config"
-	"github.com/marcodellav/blogaggregator/internal/database"
+	"github.com/marcodellav/gator/internal/config"
+	"github.com/marcodellav/gator/internal/database"
 )
 
 type state struct {
